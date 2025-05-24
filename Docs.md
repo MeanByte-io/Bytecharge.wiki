@@ -48,13 +48,13 @@ Bytecharge is distributed as a Python script (`main.py`). You need Python 3.7+ a
 ### Running a Program
 
 ```bash
-python3 main.py --run your_program.charge
+Bytecharge --run your_program.charge
 ```
 
 ### Compiling to Native Executable
 
 ```bash
-python3 main.py --compile your_program.charge -o output_binary
+Bytecharge --compile your_program.charge -o output_binary
 ```
 
 ---
@@ -210,7 +210,7 @@ Bytecharge provides a rich set of native functions, all prefixed with `bc_`. The
 ### Running a Bytecharge Program
 
 ```bash
-python3 main.py --run program.charge
+Bytecharge --run program.charge
 ```
 
 - Compiles the `.charge` file to C, then to a native executable, and runs it.
@@ -219,7 +219,7 @@ python3 main.py --run program.charge
 ### Compiling to Executable
 
 ```bash
-python3 main.py --compile program.charge -o myprogram
+Bytecharge --compile program.charge -o myprogram
 ```
 
 - Produces a native executable (`myprogram`).
@@ -245,7 +245,7 @@ python3 main.py --compile program.charge -o myprogram
 - Import with `import modulename;`.
 - Standard library modules can be listed with:
   ```bash
-  python3 main.py --list-stdlib
+  Bytecharge --list-stdlib
   ```
 
 ---
@@ -286,7 +286,7 @@ fn main() {
 
 ## Command Line Interface (CLI)
 
-Run `python3 main.py --help` for all options.
+Run `Bytecharge --help` for all options.
 
 - `--run file.charge` : Run a Bytecharge program.
 - `--compile file.charge -o output` : Compile to executable.
